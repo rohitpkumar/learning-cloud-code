@@ -1,2 +1,2 @@
-# learning-cloud-code
-Learning Cloud code set up and uses
+# learning-claude-code
+Learning Claude code set up and uses
